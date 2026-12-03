@@ -1,0 +1,11 @@
+
+body{margin:0;font-family:Arial;text-align:center;color:#111}
+header{padding:25px;font-weight:bold;letter-spacing:4px}
+section{background:#080808;color:white;padding:120px 15px}
+h1{font-size:45px;letter-spacing:3px}
+a{background:white;color:black;padding:14px;text-decoration:none}
+h2{margin:40px}
+#products{display:flex;justify-content:center;gap:20px;flex-wrap:wrap}
+.product{padding:15px;border:1px solid #ddd}
+.product img{width:180px}
+button{background:black;color:white;padding:10px;border:0}
